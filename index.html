@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Vladislav Serebryakov — Frontend / Fullstack Developer. Vue.js, React, Three.js, Laravel." />
+    <title>Vladislav Serebryakov — Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="preloader" id="preloader">
+      <div class="preloader__label">
+        <span>VS</span>
+      </div>
+    </div>
+
+    <header class="nav">
+      <a href="#top" class="nav__mark">V.S.</a>
+      <nav class="nav__links">
+        <a href="#about" class="nav__link"><span>01</span>About</a>
+        <a href="#work" class="nav__link"><span>02</span>Work</a>
+        <a href="#experience" class="nav__link"><span>03</span>Experience</a>
+        <a href="#skills" class="nav__link"><span>04</span>Skills</a>
+        <a href="#contact" class="nav__link"><span>05</span>Contact</a>
+      </nav>
+      <a href="mailto:forwardjizzy@gmail.com" class="nav__cta btn-magnetic">
+        <span>Get in touch</span>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-menu__link">About</a>
+      <a href="#work" class="mobile-menu__link">Work</a>
+      <a href="#experience" class="mobile-menu__link">Experience</a>
+      <a href="#skills" class="mobile-menu__link">Skills</a>
+      <a href="#contact" class="mobile-menu__link">Contact</a>
+    </div>
+
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
+        <main class="page-shell" id="top">
+          <section class="hero">
+            <div class="hero__eyebrow" data-reveal>
+              <span class="dot"></span>
+              Tbilisi, Georgia · open to remote roles &amp; projects
+            </div>
+            <h1 class="hero__title">
+              <span class="split-line">Vladislav</span>
+              <span class="split-line">Serebryakov</span>
+            </h1>
+            <div class="hero__row">
+              <p class="hero__role" data-reveal>
+                Frontend&nbsp;/&nbsp;Fullstack Developer building interfaces
+                with <em>Vue</em>, <em>React</em> and <em>Three.js</em>.
+              </p>
+              <div class="hero__stack" data-reveal>
+                <span>Vue 3</span>
+                <span>React</span>
+                <span>Three.js</span>
+                <span>TypeScript</span>
+                <span>Laravel</span>
+                <span>GSAP</span>
+              </div>
+            </div>
+            <a href="#work" class="hero__scroll" data-reveal>
+              <span class="hero__scroll-line"></span>
+              View Work
+            </a>
+          </section>
+
+          <div class="marquee">
+            <div class="marquee__track">
+              <span>Vue.js — React — Three.js — Laravel — TypeScript — Tailwind — MySQL — Docker — Vue.js — React — Three.js — Laravel — TypeScript — Tailwind — MySQL — Docker —&nbsp;</span>
+              <span>Vue.js — React — Three.js — Laravel — TypeScript — Tailwind — MySQL — Docker — Vue.js — React — Three.js — Laravel — TypeScript — Tailwind — MySQL — Docker —&nbsp;</span>
+            </div>
+          </div>
+
+          <section class="about" id="about">
+            <div class="section-head" data-reveal>
+              <span class="section-num">01</span>
+              <h2>About</h2>
+            </div>
+            <div class="about__grid">
+              <p class="about__text" data-reveal>
+                I build production web applications with
+                <strong>Vue 3</strong>, <strong>React</strong> and
+                <strong>Laravel</strong> — not static landing pages, but
+                systems with authentication and user dashboards. My work
+                spans coworking, manufacturing and event-industry products,
+                and I'm currently focused on system integrations and
+                business-process automation for enterprise clients.
+              </p>
+              <div class="about__facts" data-reveal>
+                <div class="fact">
+                  <span class="fact__num">2+</span>
+                  <span class="fact__label">years of commercial development</span>
+                </div>
+                <div class="fact">
+                  <span class="fact__num">4</span>
+                  <span class="fact__label">production sites with user dashboards</span>
+                </div>
+                <div class="fact">
+                  <span class="fact__num">3</span>
+                  <span class="fact__label">internships in banking development</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="work" id="work">
+            <div class="section-head" data-reveal>
+              <span class="section-num">02</span>
+              <h2>Selected Work</h2>
+            </div>
+
+            <div class="work__list">
+              <article class="project" data-reveal>
+                <div class="project__visual project__visual--browser">
+                  <div class="browser-chrome">
+                    <span class="browser-chrome__dot"></span>
+                    <span class="browser-chrome__dot"></span>
+                    <span class="browser-chrome__dot"></span>
+                    <span class="browser-chrome__url">nonametech.site</span>
+                  </div>
+                  <div class="browser-stage">
+                    <canvas class="webgl-stage" data-scene-canvas></canvas>
+                    <span class="browser-stage__hint">move your cursor</span>
+                  </div>
+                </div>
+                <div class="project__info">
+                  <div class="project__meta">
+                    <span>Personal Project</span>
+                    <span>React · Three.js · R3F</span>
+                  </div>
+                  <h3>3D Interactive Website</h3>
+                  <p>
+                    An interactive 3D website built with React Three Fiber,
+                    including a fully responsive mobile version — from scene
+                    and camera setup to interaction animations.
+                  </p>
+                  <a href="https://www.nonametech.site/" target="_blank" rel="noopener" class="project__link">
+                    nonametech.site
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <article class="project" data-reveal>
+                <div class="project__visual project__visual--dashboard">
+                  <div class="browser-chrome">
+                    <span class="browser-chrome__dot"></span>
+                    <span class="browser-chrome__dot"></span>
+                    <span class="browser-chrome__dot"></span>
+                    <span class="browser-chrome__url">dashboard</span>
+                  </div>
+                  <div class="dash" data-dash>
+                    <div class="dash__sidebar">
+                      <span class="dash__logo"></span>
+                      <span class="dash__nav-item dash__nav-item--active"></span>
+                      <span class="dash__nav-item"></span>
+                      <span class="dash__nav-item"></span>
+                      <span class="dash__nav-item"></span>
+                    </div>
+                    <div class="dash__main">
+                      <div class="dash__stats" data-dash-stats>
+                        <div class="dash__stat">
+                          <span class="dash__stat-num">4</span>
+                          <span class="dash__stat-label">Live Platforms</span>
+                        </div>
+                        <div class="dash__stat">
+                          <span class="dash__stat-num">1.2k</span>
+                          <span class="dash__stat-label">Monthly Users</span>
+                        </div>
+                        <div class="dash__stat">
+                          <span class="dash__stat-num">99.9%</span>
+                          <span class="dash__stat-label">Uptime</span>
+                        </div>
+                      </div>
+                      <div class="dash__chart-wrap">
+                        <div class="dash__chart" data-dash-chart>
+                          <span style="--h:38%"></span>
+                          <span style="--h:62%"></span>
+                          <span style="--h:48%"></span>
+                          <span style="--h:80%"></span>
+                          <span style="--h:56%"></span>
+                          <span style="--h:70%"></span>
+                          <span style="--h:44%"></span>
+                        </div>
+                        <svg class="dash__spark" viewBox="0 0 140 60" preserveAspectRatio="none">
+                          <polyline points="10,38 30,22 50,32 70,8 90,26 110,15 130,34" />
+                        </svg>
+                      </div>
+                      <div class="dash__rows" data-dash-rows>
+                        <div class="dash__row">
+                          <span class="dash__row-dot"></span>
+                          <span class="dash__row-name">Coworking Space</span>
+                          <span class="dash__row-status">Live</span>
+                        </div>
+                        <div class="dash__row">
+                          <span class="dash__row-dot"></span>
+                          <span class="dash__row-name">Manufacturing</span>
+                          <span class="dash__row-status">Live</span>
+                        </div>
+                        <div class="dash__row">
+                          <span class="dash__row-dot"></span>
+                          <span class="dash__row-name">Event Platform</span>
+                          <span class="dash__row-status">Live</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="dash__tooltip" data-dash-tooltip></div>
+                    <div class="dash__cursor" data-dash-cursor>
+                      <svg viewBox="0 0 24 24"><path d="M4 2L4 20.5L8.6 16.4L11.6 22.4L14.9 20.8L11.8 14.6L18 14.3Z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <div class="project__info">
+                  <div class="project__meta">
+                    <span>Creada Agency</span>
+                    <span>Vue 3 · Tailwind · Laravel</span>
+                  </div>
+                  <h3>Client Platforms with User Dashboards</h3>
+                  <p>
+                    Four production websites for coworking, manufacturing
+                    and exhibition/event-industry clients — each with an
+                    authenticated user dashboard rather than static pages.
+                    Frontend built with Vue 3 and Tailwind, with backend
+                    contributions in Laravel.
+                  </p>
+                </div>
+              </article>
+
+              <article class="project" data-reveal>
+                <div class="project__visual project__visual--phone">
+                  <div class="phone-mock" data-float>
+                    <span class="phone-mock__notch"></span>
+                    <div class="phone-mock__screen">
+                      <div class="app__statusbar">
+                        <span>9:41</span>
+                        <span class="app__statusbar-icons">
+                          <svg viewBox="0 0 16 10" class="signal"><rect x="0" y="6" width="2.4" height="4" rx="0.6"/><rect x="4.2" y="4" width="2.4" height="6" rx="0.6"/><rect x="8.4" y="2" width="2.4" height="8" rx="0.6"/><rect x="12.6" y="0" width="2.4" height="10" rx="0.6"/></svg>
+                          <svg viewBox="0 0 24 12" class="battery"><rect x="0.5" y="0.5" width="20" height="11" rx="2.5" fill="none" stroke="currentColor"/><rect x="21.5" y="4" width="2" height="4" rx="1"/><rect x="2" y="2" width="15" height="8" rx="1.3"/></svg>
+                        </span>
+                      </div>
+                      <div class="app__header">
+                        <span class="app__title">Today</span>
+                        <span class="app__avatar"></span>
+                      </div>
+                      <div class="app__ring">
+                        <svg viewBox="0 0 100 100">
+                          <defs>
+                            <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                              <stop offset="0%" stop-color="#ffc491" />
+                              <stop offset="100%" stop-color="#e0793f" />
+                            </linearGradient>
+                          </defs>
+                          <circle class="ring-bg" cx="50" cy="50" r="42" />
+                          <circle class="ring-fg" cx="50" cy="50" r="42" />
+                        </svg>
+                        <div class="app__ring-label">
+                          <strong>1,840</strong>
+                          <span>kcal left</span>
+                        </div>
+                      </div>
+                      <div class="app__macros">
+                        <div class="macro">
+                          <span class="macro__dot macro__dot--p"></span>
+                          <span class="macro__label">Protein</span>
+                          <span class="macro__val">92g</span>
+                        </div>
+                        <div class="macro">
+                          <span class="macro__dot macro__dot--c"></span>
+                          <span class="macro__label">Carbs</span>
+                          <span class="macro__val">210g</span>
+                        </div>
+                        <div class="macro">
+                          <span class="macro__dot macro__dot--f"></span>
+                          <span class="macro__label">Fat</span>
+                          <span class="macro__val">54g</span>
+                        </div>
+                      </div>
+                      <div class="app__list">
+                        <div class="app__item">
+                          <span class="app__item-icon">🌅</span>
+                          <span class="app__item-text">Breakfast</span>
+                          <span class="app__item-kcal">420</span>
+                        </div>
+                        <div class="app__item">
+                          <span class="app__item-icon">🥗</span>
+                          <span class="app__item-text">Lunch</span>
+                          <span class="app__item-kcal">610</span>
+                        </div>
+                        <div class="app__item">
+                          <span class="app__item-icon">🍲</span>
+                          <span class="app__item-text">Dinner</span>
+                          <span class="app__item-kcal">380</span>
+                        </div>
+                      </div>
+                      <div class="app__tabbar">
+                        <span></span><span></span><span></span><span></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="project__info">
+                  <div class="project__meta">
+                    <span>Personal Project</span>
+                    <span>Kotlin · Android</span>
+                  </div>
+                  <h3>Healthy Eating — Mobile App</h3>
+                  <p>
+                    A native Android app for tracking daily nutrition —
+                    my first step beyond the web, into mobile development.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="experience" id="experience">
+            <div class="section-head" data-reveal>
+              <span class="section-num">03</span>
+              <h2>Experience</h2>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline__line"></div>
+
+              <div class="timeline__item" data-reveal>
+                <div class="timeline__dot"></div>
+                <div class="timeline__date">Apr 2026 — Present</div>
+                <div class="timeline__body">
+                  <h3>Fullstack Web Developer (Intern)</h3>
+                  <p class="timeline__place">FORK IT — Moscow, Russia (Remote)</p>
+                  <p>
+                    Develop and maintain both client-side and server-side
+                    components of enterprise web applications. Identify,
+                    troubleshoot and fix bugs; write and run tests to verify
+                    code quality before release. Collaborate with a
+                    development team on system integration and
+                    business-process automation projects for enterprise
+                    clients.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline__item" data-reveal>
+                <div class="timeline__dot"></div>
+                <div class="timeline__date">Nov 2024 — Mar 2025</div>
+                <div class="timeline__body">
+                  <h3>Junior Web Developer</h3>
+                  <p class="timeline__place">Creada Agency — Yekaterinburg, Russia</p>
+                  <p>
+                    Built responsive front-end interfaces for 4 production
+                    websites using Vue 3 and Tailwind CSS, each including an
+                    authenticated user dashboard rather than static pages.
+                    Contributed to back-end functionality in Laravel
+                    (controllers, models, migrations). Delivered projects
+                    for clients in coworking, industrial manufacturing and
+                    exhibition/event sectors.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline__item" data-reveal>
+                <div class="timeline__dot"></div>
+                <div class="timeline__date">Jun 2024 — May 2025</div>
+                <div class="timeline__body">
+                  <h3>Front-End Development Intern</h3>
+                  <p class="timeline__place">Ural Bank for Reconstruction and Development (UBRD) — Yekaterinburg, Russia</p>
+                  <p>
+                    Completed three internship terms within the bank's
+                    front-end development team, supporting front-end
+                    development tasks on internal digital banking projects.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="skills" id="skills">
+            <div class="section-head" data-reveal>
+              <span class="section-num">04</span>
+              <h2>Skills</h2>
+            </div>
+
+            <div class="skills__grid">
+              <div class="skills__group" data-reveal>
+                <h3>Languages</h3>
+                <ul>
+                  <li>JavaScript</li>
+                  <li>TypeScript</li>
+                  <li>PHP</li>
+                  <li>SQL</li>
+                </ul>
+              </div>
+              <div class="skills__group" data-reveal>
+                <h3>Frontend</h3>
+                <ul>
+                  <li>Vue.js 3</li>
+                  <li>React&nbsp;/&nbsp;React Three Fiber</li>
+                  <li>Angular (basic)</li>
+                  <li>HTML5&nbsp;/&nbsp;CSS3</li>
+                  <li>Tailwind CSS</li>
+                  <li>SCSS&nbsp;/&nbsp;LESS</li>
+                  <li>Bootstrap</li>
+                  <li>PrimeVue</li>
+                </ul>
+              </div>
+              <div class="skills__group" data-reveal>
+                <h3>Backend</h3>
+                <ul>
+                  <li>Laravel</li>
+                  <li>REST API</li>
+                  <li>MySQL</li>
+                </ul>
+              </div>
+              <div class="skills__group" data-reveal>
+                <h3>Tools</h3>
+                <ul>
+                  <li>Git</li>
+                  <li>Docker</li>
+                  <li>Nginx</li>
+                  <li>Three.js</li>
+                  <li>Kotlin (Android)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="edu" data-reveal>
+              <div class="edu__item">
+                <h4>Education</h4>
+                <p>B.Eng. in Information Systems and Technologies, 2025</p>
+                <p class="muted">Russian State Vocational Pedagogical University, Institute of Engineering Education, Yekaterinburg, Russia</p>
+              </div>
+              <div class="edu__item">
+                <h4>Languages</h4>
+                <p>Russian — native</p>
+                <p class="muted">English — B1–B2, comfortable reading technical documentation</p>
+              </div>
+              <div class="edu__item">
+                <h4>Additional</h4>
+                <p>Participant, Sberbank corporate hackathon</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="contact" id="contact">
+            <div class="contact__inner" data-reveal>
+              <span class="section-num">05</span>
+              <h2 class="contact__title">
+                Let's build <em>something together</em>
+              </h2>
+              <a href="mailto:forwardjizzy@gmail.com" class="contact__email btn-magnetic">
+                forwardjizzy@gmail.com
+              </a>
+              <div class="contact__links">
+                <a href="https://github.com/jizzyone" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/vladislav-serebryakov-29939b422/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a href="https://www.nonametech.site/" target="_blank" rel="noopener">nonametech.site ↗</a>
+                <a href="tel:+995551255297">+995 551 255 297</a>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer">
+          <div class="footer__inner">
+            <span>© 2026 Vladislav Serebryakov</span>
+            <span>Tbilisi, Georgia</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
